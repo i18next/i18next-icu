@@ -221,12 +221,6 @@ Both settings are type-only; runtime interpolation is handled by `intl-messagefo
 
 - updated `intl-messageformat` dependency. Adding locales-data is no longer needed.
 
----
+## Locize, from the people who maintain i18next
 
-<h3 align="center">Gold Sponsors</h3>
-
-<p align="center">
-  <a href="https://www.locize.com/?utm_source=i18next_icu_readme&utm_medium=github&utm_campaign=readme" target="_blank">
-    <img src="https://raw.githubusercontent.com/i18next/i18next/master/assets/locize_sponsor_240.gif" width="240px">
-  </a>
-</p>
+[Locize](https://www.locize.com/i18next) is our translation management service, and its customers fund the work on i18next. It fits when people who do not write code change the texts, and when every language should be updated in one place.
